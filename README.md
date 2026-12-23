@@ -45,4 +45,6 @@ O aplicativo permite simular investimentos informando valores, aportes mensais, 
 
 Este projeto faz parte da minha jornada de aprendizado em desenvolvimento Android. Foi criado para praticar lógica de programação, criação de interfaces e desenvolvimento de funcionalidades utilizando Kotlin.
 
-Pretendo continuar melhorando o aplicativo e aprendendo novas tecnologias.
+## linkedin
+www.linkedin.com/in/gusttavo_andrade
+
