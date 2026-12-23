@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SIMULADOR DE INVESTIMENTOS</string>
+    <string name="botao_comecar">comecar</string>
+    <string name="botao_calcular">calcular</string>
+</resources>
