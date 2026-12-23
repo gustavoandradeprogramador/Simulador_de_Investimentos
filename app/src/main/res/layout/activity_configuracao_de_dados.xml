@@ -254,7 +254,7 @@
         android:layout_height="wrap_content"
         android:layout_marginBottom="24dp"
         android:backgroundTint="#0db729"
-        android:text="@string/botao_calcular"
+        android:text="Calcular"
         android:textSize="16sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
